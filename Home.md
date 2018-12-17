@@ -2,4 +2,14 @@ Welcome to the Refactoring-Bot wiki!
 
 ## About the bot
 
-Implementing the vision of an autonomous bot to eliminate code smells through automatic refactoring. The changes are made available to the developers as pull requests for easy review.
+Implementing the vision of an autonomous bot to eliminate code smells through automatic refactoring. 
+The bot performs automatic refactorings based on the results of static code analysis from analysis services such as SonarCloud or comments in pull requests from file hosting services such as GitHub.
+After successful refactoring, the bot creates/updates a pull request with the changes.
+
+The bot is being developed as part of a research project at the Institute for Software Technology at the University of Stuttgart. Contributions are welcome!
+
+## Content of the wiki
+
++ [[Set up the bot as developer|set-up-the-bot-as-developer]]
++ [[Static code analysis findings that the bot can fix|static-code-analysis-findings-that-the-bot-can-fix]]
++ [[Pull request comments that the bot can understand|pull-request-comments-that-the-bot-can-understand]] (TODO)
