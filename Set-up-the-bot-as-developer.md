@@ -1,5 +1,3 @@
-# Set up the bot as developer
-
 ## Prerequisites...
 
 ### ...to run the bot
