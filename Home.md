@@ -7,7 +7,7 @@ The bot performs automatic refactorings based on the results of static code anal
 After successful refactoring, the bot creates/updates a pull request with the changes.
 
 The findings that the bot can fix automatically are demonstrated using the [Bot-Playground](https://github.com/Refactoring-Bot/Bot-Playground) repository.
-The project in the linked repository contains exactly one example per code smell that the bot can automatically fix. At present, these are exclusively findings of SonarQube.
+The project in the linked repository contains exactly one example per code smell that the bot can (soon) automatically fix. At present, these are exclusively findings of SonarQube.
 
 The bot is being developed as part of a research project at the Institute for Software Technology at the University of Stuttgart. Contributions are welcome!
 
