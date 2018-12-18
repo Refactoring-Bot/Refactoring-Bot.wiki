@@ -1,10 +1,11 @@
-## What filehosting services are supported?
+## Q&A
+### What filehosting services are supported?
 Only GitHub is supported for now.
 
-## What kind of pull requests are supported?
+### What kind of pull requests are supported?
 Only open pull requests will be scanned for comments.
 
-## What kind of comments are supported?
+### What kind of comments are supported?
 Comments pointing to a changed file are supported. It does not matter where inside the changed file (line of code) the comment is pointing to. This is because the comment position returned by the API does NOT correspond to the true position of the comment inside the changed file (GitHub).
 
 ## What refactoring operations are supported?
