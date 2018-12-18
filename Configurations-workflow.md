@@ -10,7 +10,6 @@ To create a configuration, a user must send a ConfigurationDTO object inside the
 
 ### Configuration creation workflow
 
-![Participating Java-Classes](https://imgur.com/nxPooly)
 
 ## Delete a configuration
 
