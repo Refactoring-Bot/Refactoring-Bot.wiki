@@ -10,6 +10,8 @@ Comments pointing to a changed file are supported. It does not matter where insi
 
 ## What refactoring operations are supported?
 
+Refactoring operations marked as WIP might not work properly at the moment.
+
 ### Adding override annotation to a method declaration
 **BOT-Command:** ADD ANNOTATION Override LINE x
 
