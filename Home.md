@@ -14,5 +14,5 @@ The bot is being developed as part of a research project at the Institute for So
 ## Content of the wiki
 
 + [[Set up the bot as developer|set-up-the-bot-as-developer]]
-+ [[Refactoring with pull request comments|Refactoring-with-pull-request-comments]]
++ [[Correct pull request comments|Correct-pull-request-comments]]
 + [[Bot workflow|Bot-workflow]] (TODO)
