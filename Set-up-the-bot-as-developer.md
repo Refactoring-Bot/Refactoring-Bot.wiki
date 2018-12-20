@@ -2,7 +2,8 @@
 
 ### ...to run the bot
 
-1. [MySQL](https://www.mysql.com/de/products/community/) must be installed, configured and running.
+1. The bot needs access to a MySQL DB instance to save its data. Use an existing one, [download MySQL](https://www.mysql.com/de/products/community/) for your OS, or create a docker container via `docker run --name refactoring-bot-db -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest`.  
+In this MySQL instance, you need to create a schema with the name `refactoringbot_db` and make sure the user for the bot has access rights to this schema.
 2. [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) must be installed.
 3. The commits and pull requests are created under a specific account. You can either use your existing GitHub account or create a new one. In any case you need to generate and provide an [API token](https://github.com/settings/tokens).
 
@@ -15,10 +16,10 @@
 
 
 ## How to use the bot
-1. If not already done, create a MySQL connection and a user who can access it. Then create an empty database. You need the name of the database in step 3.
-2. Import [the project](https://github.com/Refactoring-Bot/Refactoring-Bot) as maven project to your IDE.
-3. In your IDE, copy the application_example.yml file, rename it to application.yml and fill the example values with your own.
-4. Run the project as Spring-Project. If you use Eclipse, *run as maven build...* and add ``spring-boot:run`` to the goals.
-5. If your browser does not automatically open the Swagger-UI (automated GUI), you must do so manually at ``http://localhost:*YOUR_PORT*/swagger-ui.html``.
-6. Go to the Configuration-Controller and create a configuration. Here we basically define which account should be used on which repository.
-7. If successful, go to the Refactoring-Controller and perform refactorings with comments from pull-requests of GitHub or from a static code analysis of sonarcloud. You will have to chose the configuration you want to use with the configuration ID.
+1. Import [the project](https://github.com/Refactoring-Bot/Refactoring-Bot) as maven project to your IDE.
+2. In your IDE, copy the configuration file `src/main/resources/application_example.yml` and rename it to `src/main/resources/application.yml`. 
+3. Run the project as Spring-Project. If you use Eclipse, *run as maven build...* and add ``spring-boot:run`` to the goals.  
+*OR* Execute the command `mvn install` to create the executable JAR file for the bot and run the created JAR file via `java -jar ./target/RefactoringBot-0.0.1-SNAPSHOT.jar`. 
+4. The API should now be available at `http://localhost:8808` and the SwaggerUI will open in the browser.
+5. Go to the Configuration-Controller and create a configuration. Here we basically define which account should be used on which repository.
+6. If successful, go to the Refactoring-Controller and perform refactorings with comments from pull-requests of GitHub or from a static code analysis of sonarcloud. You will have to chose the configuration you want to use with the configuration ID.
