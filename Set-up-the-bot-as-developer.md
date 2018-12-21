@@ -23,3 +23,6 @@ In this MySQL instance, you need to create a schema with the name `refactoringbo
 4. The API should now be available at `http://localhost:8808` and the SwaggerUI will open in the browser.
 5. Go to the Configuration-Controller and create a configuration. Here we basically define which account should be used on which repository.
 6. If successful, go to the Refactoring-Controller and perform refactorings with comments from pull-requests of GitHub or from a static code analysis of sonarcloud. You will have to chose the configuration you want to use with the configuration ID.
+
+## See also
++ [Contributing guidelines](https://github.com/Refactoring-Bot/Refactoring-Bot/blob/master/CONTRIBUTING.md)
