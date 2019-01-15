@@ -17,8 +17,10 @@ Refactoring operations marked as WIP might not work properly at the moment.
 
 x needs to be replaced by the line-number where the method is declarated. For now we only support the Override annotation.
 
-### Reordering all modifiers inside a file correctly
-**BOT-Command:** BOT REORDER MODIFIER
+### Reordering modifiers of a field declaration inside a file correctly
+**BOT-Command:** BOT REORDER MODIFIER LINE x
+
+x needs to be replaced by the line-number where the field with incorrectly ordered modifiers is located.
 
 ### Rename method [WIP]
 **BOT-Command:** BOT RENAME METHOD LINE x TO y
