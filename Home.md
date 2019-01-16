@@ -16,4 +16,4 @@ The bot is being developed as part of a research project at the Institute for So
 + [[Set up the bot as developer|set-up-the-bot-as-developer]]
 + [[Pull request comment syntax|Pull-Request-Comment-Syntax]]
 + [[Bot functions|Bot-functions]]
-+ [[Bot functions|Bot-functions]]
++ [[Updating the bot grammar|Updating-the-bot-grammar]]
