@@ -12,4 +12,4 @@ After the 'BotOperations.g4' has been edited to the developers liking and saved,
 
 ### **Step 3:**
 
-If 'Step 2* was successful, Antlr will generate multiple files under 'target\generated-sources\antlr4'. Copy those files and overwrite the files from 'src\main\java\de\refactoringbot\grammar' with the new generated files.
+If 'Step 2* was successful, Antlr will generate multiple files under 'target\generated-sources\antlr4'. Overwrite the files from 'src\main\java\de\refactoringbot\grammar' with the new generated files.
