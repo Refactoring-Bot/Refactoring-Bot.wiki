@@ -2,7 +2,7 @@
 
 ### ...to run the bot
 
-1. The bot needs access to a MySQL DB instance to save its data. Use an existing one, [download MySQL](https://www.mysql.com/de/products/community/) for your OS, or create a docker container via `docker run --name refactoring-bot-db -p 3306:3306 -e MYSQL_ROOT_PASSWORD=root -d mysql:latest`.  
+1. The bot needs access to a MySQL DB instance to save its data. Use an existing one, [download MySQL](https://www.mysql.com/de/products/community/) for your OS, or refer to our [Docker Repository](https://github.com/Refactoring-Bot/Docker) for detailed usage instructions with `docker` or `docker-compose`.
 In this MySQL instance, you need to create a schema with the name `refactoringbot_db` and make sure the user for the bot has access rights to this schema.
 2. [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) must be installed.
 3. The commits and pull requests are created under a specific account. You can either use your existing GitHub account or create a new one. In any case you need to generate and provide an [API token](https://github.com/settings/tokens).
@@ -15,7 +15,7 @@ In this MySQL instance, you need to create a schema with the name `refactoringbo
 1. Repository needs to be publicly hosted on a file hosting service (only GitHub is supported at the moment).
 
 
-## How to use the bot
+## Project setup
 1. Import [the project](https://github.com/Refactoring-Bot/Refactoring-Bot) as maven project to your IDE.
 2. In your IDE, copy the configuration file `src/main/resources/application_example.yml` and rename it to `src/main/resources/application.yml`. 
 3. Run the project as Spring-Project. If you use Eclipse, *run as maven build...* and add ``spring-boot:run`` to the goals.  
