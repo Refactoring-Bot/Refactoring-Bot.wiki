@@ -1,4 +1,3 @@
-# Q&A
 ## What filehosting services are supported?
 Only GitHub is supported for now.
 
