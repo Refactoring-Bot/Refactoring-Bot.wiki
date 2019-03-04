@@ -1,14 +1,14 @@
-## Q&A
-### What filehosting services are supported?
+# Q&A
+## What filehosting services are supported?
 Only GitHub is supported for now.
 
-### What kind of pull requests are supported?
+## What kind of pull requests are supported?
 Only open pull requests will be scanned for comments.
 
-### What kind of comments are supported?
+## What kind of comments are supported?
 Comments pointing to a changed file are supported. It is important to place the comment at the specific line where you want the refactoring to be performed. You want to rename a method? Place the comment at the line where the method is declarated.
 
-### What refactoring operations are supported?
+## What refactoring operations are supported?
 
 We currently support the following refactorings:
 1. Rename-Method
@@ -16,11 +16,11 @@ We currently support the following refactorings:
 3. Add-Annotation-Override
 4. Reorder-Modifier
 
-## Comment Processing
+# Comment Processing
 
 We currently support two ways to process comments.
 
-### Strict refactoring grammar with ANTLR
+## Strict refactoring grammar with ANTLR
 
 We are using a refactoring specific language similar to SQL to process comments. Every comment needs to start with the tagged name of the bot user. (the user who created the pull request, example: @Botname with Botname being the username of the bot account).
 
