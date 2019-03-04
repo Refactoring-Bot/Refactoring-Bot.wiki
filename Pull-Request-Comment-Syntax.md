@@ -38,3 +38,27 @@ y needs to be replaced by the new name of the method.
 **BOT-Command:** @Botname REMOVE PARAMETER y
 
 y needs to be replaced by the parameter name of the parameter that should be deleted.
+
+## Refactoring using natural language processing
+
+We support natural language support with the help of wit.ai. This way, we can write comments using the english language to give our bots refactoring orders. It is important to tag the bot somewhere inside the comment. To tag a bot just add an @ in front of his username (@Botname if the username of the bot is Botname).
+
+### Example: Adding override annotation to a method declaration
+1. @Botname Could you override this method?
+2. Would you add an override annotation here please? @Botname
+
+### Example: Reordering modifiers of a field declaration inside a file correctly
+1. @Botname Could you reorder these modifier?
+2. Hey @Botname, the order of the modifiers looks fishy.
+
+### Example: Rename method
+1. 'betterName' would be a more suitable name for this method. @Botname
+2. @Botname: Can you rename this method to betterName please?
+
+Here, it is important to let the bot know what the new method name should be.
+
+### Example: Remove method parameter
+1. @Botname: I would like you to remove the unused parameter param.
+2. Is the parameter c even used here, @Botname? 
+
+Again, it is very important to tell the bot what parameter he should remove by using the parameter name.
