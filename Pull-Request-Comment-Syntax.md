@@ -26,7 +26,7 @@ We currently support two ways to process comments.
 We are using a refactoring specific language similar to SQL to process comments. Every comment needs to start with the tagged name of the bot user. (the user who created the pull request, example: @Botname with Botname being the username of the bot account).
 
 ### Example: Adding override annotation to a method declaration
-**BOT-Command:** @Botname ANNOTATION Override
+**BOT-Command:** @Botname ADD ANNOTATION Override
 
 ### Example: Reordering modifiers of a field declaration inside a file correctly
 **BOT-Command:** @Botname REORDER MODIFIER
