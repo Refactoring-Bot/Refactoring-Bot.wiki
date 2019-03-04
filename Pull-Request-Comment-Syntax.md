@@ -10,20 +10,24 @@ Comments pointing to a changed file are supported. It is important to place the 
 
 ## What refactoring operations are supported?
 
-Refactoring operations marked as WIP might not work properly at the moment.
+We currently support the following refactorings:
+1. Rename-Method
+2. Remove-Method-Parameter
+3. Add-Annotation-Override
+4. Reorder-Modifier
 
 ### Adding override annotation to a method declaration
-**BOT-Command:** ADD ANNOTATION Override
+**BOT-Command:** @Botname ANNOTATION Override
 
 ### Reordering modifiers of a field declaration inside a file correctly
-**BOT-Command:** BOT REORDER MODIFIER
+**BOT-Command:** @Botname REORDER MODIFIER
 
 ### Rename method
-**BOT-Command:** BOT RENAME METHOD TO y
+**BOT-Command:** @Botname RENAME METHOD TO y
 
 y needs to be replaced by the new name of the method.
 
 ### Remove method parameter
-**BOT-Command:** BOT REMOVE PARAMETER y
+**BOT-Command:** @Botname REMOVE PARAMETER y
 
 y needs to be replaced by the parameter name of the parameter that should be deleted.
