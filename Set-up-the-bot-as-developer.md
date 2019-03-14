@@ -32,7 +32,7 @@ In this MySQL instance, you need to create a schema with the name `refactoringbo
   "analysisServiceApiLink": "https://sonarcloud.io/api",
   "analysisServiceProjectKey": "Bot-Playground:Bot-Playground",
   "botEmail": "bot@example.org",
-  "botName": "JasonRobot",
+  "botName": "Samantha-Bo",
   "botToken": "12345abc678d9efg",
   "maxAmountRequests": 2,
   "repoName": "Bot-Playground",
