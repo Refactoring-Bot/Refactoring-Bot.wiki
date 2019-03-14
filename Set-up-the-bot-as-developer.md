@@ -21,8 +21,25 @@ In this MySQL instance, you need to create a schema with the name `refactoringbo
 3. Run the project as Spring-Project. If you use Eclipse, *run as maven build...* and add ``spring-boot:run`` to the goals.  
 *OR* Execute the command `mvn install` to create the executable JAR file for the bot and run the created JAR file via `java -jar ./target/RefactoringBot-0.0.1-SNAPSHOT.jar`. 
 4. The API should now be available at `http://localhost:8808` and the SwaggerUI will open in the browser.
-5. Go to the Configuration-Controller and create a configuration. Here we basically define which account should be used on which repository.
+5. Go to the Configuration-Controller and create a configuration*. Here we basically define which account should be used on which repository.
 6. If successful, go to the Refactoring-Controller and perform refactorings with comments from pull-requests of GitHub or from a static code analysis of sonarcloud. You will have to chose the configuration you want to use with the configuration ID.
+
+*example configuration:
+
+```json
+{  
+  "analysisService": "sonarqube",  
+  "analysisServiceApiLink": "https://sonarcloud.io/api",
+  "analysisServiceProjectKey": "Bot-Playground:Bot-Playground",
+  "botEmail": "bot@example.org",
+  "botName": "JasonRobot",
+  "botToken": "12345abc678d9efg",
+  "maxAmountRequests": 2,
+  "repoName": "Bot-Playground",
+  "repoOwner": "Refactoring-Bot",
+  "repoService": "github"
+}
+```
 
 ## See also
 + [Contributing guidelines](https://github.com/Refactoring-Bot/Refactoring-Bot/blob/master/CONTRIBUTING.md)
