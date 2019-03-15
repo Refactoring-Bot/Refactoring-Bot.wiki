@@ -8,7 +8,7 @@ In this MySQL instance, you need to create a schema with the name `refactoringbo
 3. The commits and pull requests are created under a specific account. You can either use your existing GitHub account or create a new one. In any case you need to generate and provide an [API token](https://github.com/settings/tokens).
 
 ### ...to perform refactorings based on static code analysis
-1. Project needs to be publicly hosted on a analysis service (only [sonarcloud](https://sonarcloud.io/about) is supported at the moment).
+1. Results of the static code analysis is available (e.g. via [sonarcloud](https://sonarcloud.io/about) or a local SonarQube instance).
 2. A unique *Project Key* of the hosted project must be available for the API access of the analysis service.
 
 ### ...for the project you would like to refactor with comments from pull-requests
