@@ -10,9 +10,3 @@ The findings that the bot can fix automatically are demonstrated using the [Bot-
 The project in the linked repository contains exactly one example per code smell that the bot can (soon) automatically fix. At present, these are exclusively findings of SonarQube.
 
 The bot is being developed as part of a research project at the Institute for Software Technology at the University of Stuttgart. Contributions are welcome!
-
-## Content of the wiki
-
-+ [[Set up the bot as developer|set-up-the-bot-as-developer]]
-+ [[Pull request comment syntax|Pull-Request-Comment-Syntax]]
-+ [[Updating the bot grammar|Updating-the-bot-grammar]]
