@@ -1,10 +1,10 @@
 # Q&A
 
 ## What filehosting services are supported?
-Only GitHub is supported for now.
+GitHub and GitLab are supported for now.
 
 ## What kind of pull requests are supported?
-Only open pull requests will be scanned for comments.
+Only open pull/merge requests will be scanned for comments.
 
 ## What kind of comments are supported?
 Comments pointing to a changed file are supported. It is important to place the comment at the specific line where you want the refactoring to be performed. You want to rename a method? Place the comment at the line where the method is declarated.
