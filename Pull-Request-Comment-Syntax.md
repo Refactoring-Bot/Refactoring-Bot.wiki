@@ -17,6 +17,8 @@ We currently support the following refactorings:
 3. Add-Annotation-Override
 4. Reorder-Modifier
 
+![refactoring-bot-interaction-example](https://user-images.githubusercontent.com/8142971/61795378-96e21c80-ae23-11e9-885e-52ac480108b6.png)
+
 # Comment Processing
 
 We currently support two ways to process comments.
@@ -64,3 +66,4 @@ Here, it is important to let the bot know what the new method name should be.
 2. Is the parameter c even used here, @Botname? 
 
 Again, it is very important to tell the bot what parameter he should remove by using the parameter name.
+
